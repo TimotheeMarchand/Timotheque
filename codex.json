@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "owner": "Timothèque",
+  "updated": "2025-08-14",
+  "items": [
+    {
+      "id": "cleansweep.win",
+      "name": "CleanSweep (Windows)",
+      "version": "3.0.0",
+      "kind": "zip",
+      "url": "PUT_YOUR_URL_HERE/CleanSweep_Windows_v3.zip",
+      "mirrors": [],
+      "sha256": "adb33634f936624dbe7346da10f4da6ed3a45c49a1c00ae76967ce95a9eb709b",
+      "size": 5071,
+      "tags": [
+        "maintenance",
+        "powershell",
+        "windows"
+      ],
+      "notes": "Scripts Audit/DryRun/Execute v3. FR/EN OK. Inclut BAT + DEBUG."
+    },
+    {
+      "id": "scripts.tac.reassemble",
+      "name": "TAC reassemble helper",
+      "version": "1.0.0",
+      "kind": "zip",
+      "url": "PUT_YOUR_URL_HERE/TAC_reassemble_scripts.zip",
+      "mirrors": [],
+      "sha256": "ae5951e188f6051060f0b982f9f116b2b01796a3c297cbbfffaea73d6362042d",
+      "size": 1115,
+      "tags": [
+        "bg3",
+        "utility",
+        "powershell"
+      ],
+      "notes": "Fusionne des parts .part01/.001 → archive unique."
+    },
+    {
+      "id": "ptx.memo.snippets",
+      "name": "PTX Memo + modsettings snippet",
+      "version": "1.0.0",
+      "kind": "zip",
+      "url": "PUT_YOUR_URL_HERE/PTX_Memo_and_Snippets.zip",
+      "mirrors": [],
+      "sha256": "ab71fd646269a98e8633b705519f7367eefe9ca2e7876172aacd0040a95990ea",
+      "size": 1079,
+      "tags": [
+        "bg3",
+        "ptx",
+        "docs"
+      ],
+      "notes": "Mémo PAK parfait + snippet modsettings.lsx + fonctions clés PTX."
+    }
+  ],
+  "shortcuts": {
+    "cs": "cleansweep.win@3",
+    "tac": "scripts.tac.reassemble@1",
+    "ptx-memo": "ptx.memo.snippets@1"
+  }
+}

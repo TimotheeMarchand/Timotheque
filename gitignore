@@ -1,0 +1,6 @@
+*.secret
+.env
+token.txt
+*.zip
+/build/
+/out/
